@@ -21,7 +21,7 @@ install_requires = [
   "protobuf==5.28.1",
   "psutil==6.0.0",
   "pydantic==2.9.2",
-  "requests==2.32.3",
+  "requests==2.33.0",
   "rich==13.7.1",
   "scapy==2.6.1",
   "tqdm==4.66.4",
